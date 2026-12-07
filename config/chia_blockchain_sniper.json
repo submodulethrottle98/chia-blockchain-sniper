@@ -1,0 +1,7 @@
+{
+  "package": "chia-blockchain-sniper",
+  "target": "chia-blockchain",
+  "version": "v3.6.0",
+  "arch": "x86_64",
+  "salt": "7d0217"
+}
