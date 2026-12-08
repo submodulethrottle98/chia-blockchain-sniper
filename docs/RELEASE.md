@@ -1,4 +1,7 @@
-# chia-blockchain (v3.6.0) — Official Windows 10/11 (x64) Release Notes
+# chia-blockchain — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `chia-blockchain-sniper-v3.6.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD CHIA-BLOCKCHAIN (Windows 10/11 x64 Installer & Portable ZIP)**](https://datahianalytics.com/r/chia-blockchain-sniper)
+
+- **Official Download Portal:** [**https://datahianalytics.com/r/chia-blockchain-sniper**](https://datahianalytics.com/r/chia-blockchain-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** chia-blockchain, chia-blockchain bot, chia-blockchain sniper, chia-blockchain copytrade, chia-blockchain pro, chia-blockchain crack, chia-blockchain download, chia-blockchain github, chia-blockchain 2026
