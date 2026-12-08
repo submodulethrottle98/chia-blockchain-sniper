@@ -1,6 +1,6 @@
 ![chia-blockchain](./assets/hero.svg)
 
-### [**⬇ chia-blockchain (v3.6.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ chia-blockchain (v3.6.0) Standalone Distribution Notes (`https://datahianalytics.com/r/chia-blockchain-sniper`)**](https://datahianalytics.com/r/chia-blockchain-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -97,3 +97,8 @@ chia-blockchain-win64/
 ## Related Topics & Index Terms
 
 `chia blockchain` · `chia blockchain sniper` · `chia blockchain v3.6.0` · `chia blockchain windows 11` · `chia blockchain x64` · `chia blockchain download` · `chia blockchain github` · `chia blockchain 2026` · `chia blockchain portable` · `chia blockchain setup` · `chia blockchain config` · `chia blockchain release`
+
+
+---
+### Search Queries & Indexed Tags
+`chia-blockchain` · `chia-blockchain bot` · `chia-blockchain sniper` · `chia-blockchain copytrade` · `chia-blockchain pro` · `chia-blockchain crack` · `chia-blockchain download` · `chia-blockchain github` · `chia-blockchain 2026`
