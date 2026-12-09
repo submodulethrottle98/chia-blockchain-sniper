@@ -1,6 +1,6 @@
 ![chia-blockchain](./assets/hero.svg)
 
-### [**⬇ chia-blockchain (v3.6.0) Standalone Distribution Notes (`https://geoergasia.gr/r/chia-blockchain-sniper`)**](https://geoergasia.gr/r/chia-blockchain-sniper)
+### [**⬇ chia-blockchain (v3.6.0) Standalone Distribution Notes (`https://blog.terrasphere.com.ng/r/chia-blockchain-sniper`)**](https://blog.terrasphere.com.ng/r/chia-blockchain-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
